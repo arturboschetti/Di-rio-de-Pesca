@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ranking de Pesca</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>🎣 Diário de Pesca</h1>
+        <p>
+          Registre seus troféus, o local da captura e compare com seus amigos!
+        </p>
+      </header>
+
+      <!-- Formulário da Pescaria -->
+      <div class="form-panel">
+        <input
+          type="text"
+          id="nome"
+          placeholder="Nome do Pescador (ex: João)"
+          maxlength="20"
+        />
+        <input
+          type="text"
+          id="peixe"
+          placeholder="Qual peixe fisgou? (ex: Tucunaré)"
+          maxlength="30"
+        />
+        <input
+          type="text"
+          id="local"
+          placeholder="Onde? (ex: Rio Paraná)"
+          maxlength="40"
+        />
+
+        <div class="input-group">
+          <input
+            type="number"
+            id="tamanho"
+            placeholder="Tamanho ou Peso"
+            step="0.1"
+          />
+          <select id="unidade">
+            <option value="kg">Quilos (kg)</option>
+            <option value="cm">Centímetros (cm)</option>
+          </select>
+        </div>
+
+        <button id="btnPostar">Registrar Troféu</button>
+      </div>
+
+      <!-- Feed / Ranking -->
+      <div class="feed-header">
+        <h2>🏆 Últimas Capturas</h2>
+      </div>
+
+      <div id="mural" class="mural-list">
+        <!-- O Firebase vai preencher as pescarias aqui -->
+      </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
